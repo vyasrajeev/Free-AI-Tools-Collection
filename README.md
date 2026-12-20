@@ -45,6 +45,7 @@ This repo aims to be a **handy collection** for anyone exploring the best free A
 | **CodeGeeX** | Cloud-based AI autocomplete. | 20+ languages, real-time. | [Site](https://codegeex.ai/) |
 | **AskCodi** | Natural language → code. | SQL, functions, docs generation. | [Site](https://www.askcodi.com/) |
 | **OpenAI Codex** | GPT-based coding engine. | Translate text → code (API). | [Info](https://openai.com/research/codex) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | - | [remyndai.com](https://remyndai.com) |
 
 ---
 
