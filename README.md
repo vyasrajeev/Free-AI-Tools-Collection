@@ -45,6 +45,7 @@ This repo aims to be a **handy collection** for anyone exploring the best free A
 | **CodeGeeX** | Cloud-based AI autocomplete. | 20+ languages, real-time. | [Site](https://codegeex.ai/) |
 | **AskCodi** | Natural language → code. | SQL, functions, docs generation. | [Site](https://www.askcodi.com/) |
 | **OpenAI Codex** | GPT-based coding engine. | Translate text → code (API). | [Info](https://openai.com/research/codex) |
+| **DSH Explore** | Find playable references for AI coding projects. | Free prompts and previews, optional DeepSeek Harness plugin. | [Site](https://dshapp.ai/) |
 
 ---
 
