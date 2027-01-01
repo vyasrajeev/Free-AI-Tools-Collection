@@ -18,6 +18,7 @@ This repo aims to be a **handy collection** for anyone exploring the best free A
 
 | Tool | Description | Highlights | Link |
 |------|-------------|------------|------|
+| **ChatPine** | Answers visitor questions using a site’s FAQs | Free plan for one site, 100 AI requests per month | [Setup guide](https://chatpine.com/skills) |
 | **Google Gemini (Free Tier)** | Google’s flagship chatbot (Gemini 2.5 Flash/Pro). | Multimodal, real-time web, images & reasoning. | [Learn more](https://www.thesun.co.uk/tech/36371377/what-is-google-gemini-ai/?utm_source=chatgpt.com) |
 | **Lumo (Proton)** | Privacy-first chatbot with encryption. | Secure, no data logging, great for coding queries. | [Learn more](https://www.lifewire.com/proton-lumo-private-chatbot-11795838?utm_source=chatgpt.com) |
 | **Meta AI (Llama 4)** | Free AI embedded in WhatsApp, Instagram, Messenger. | Image generation, chat, reasoning. | [Learn more](https://www.lifewire.com/what-is-meta-ai-8648041?utm_source=chatgpt.com) |
